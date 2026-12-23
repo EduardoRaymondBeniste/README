@@ -3,9 +3,7 @@
 
 Exercício 1 do curso da Danki Lab: automatizar uma tarefa repetitiva (limpar e organizar a caixa de entrada).
 
-**Autor:** Eduardo Raymond Beniste
-**E-mail:** eduardoraymondbeniste999@gmail.com
-**WhatsApp:** (21) 99733-2750
+
 
 ## O que faz
 
