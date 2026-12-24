@@ -1,0 +1,27 @@
+=== Execução 1 ===
+Contas e segurança   | no-reply@accounts.google.com       | Alerta de segurança
+Contas e segurança   | atendimento@dankicode.com          | Seu acesso ao Danki Lab
+Lixeira (sugestão)   | oi@rocketseat.com.br               | Já tem assunto pra puxar na ceia?
+Vagas                | jobs-noreply@linkedin.com          | CAST está contratando para um cargo de API
+Lixeira (sugestão)   | editorpicks@nytimes.com            | U.S. ramps up planning
+
+Resumo: {'Contas e segurança': 2, 'Lixeira (sugestão)': 2, 'Vagas': 1} | total: 5
+
+=== Execução 2 ===
+Lixeira (sugestão)   | contato@dankicode.com              | 11 aulas novas em dezembro
+Vagas                | jobalerts-noreply@linkedin.com     | Analista de Sistemas Sênior
+Cursos               | codingtemple@app.disco.co          | Happy Holidays! Here's Your Schedule
+Contas e segurança   | todomundo@nubank.com.br            | Saiba como se proteger de golpes
+Lixeira (sugestão)   | ead@dio.me                         | Sua bolsa de estudo
+
+Resumo: {'Lixeira (sugestão)': 2, 'Vagas': 1, 'Cursos': 1, 'Contas e segurança': 1} | total: 5
+
+=== Execução 3 ===
+Contas e segurança   | unidade@smartfit.com               | Unidade fechada falta de Luz
+Revisar à mão        | info@realpython.com                | AI Agent Memory in Python
+Revisar à mão        | notification@a.santanderopenacademy.com | Temos novidades sobre sua inscrição
+Revisar à mão        | googlecloud@google.com             | Como executivos recebem o ROI com a IA
+Lixeira (sugestão)   | atendimento@mail1.empiricus.com.br | Ganhe em dólar
+
+Resumo: {'Contas e segurança': 1, 'Revisar à mão': 3, 'Lixeira (sugestão)': 1} | total: 5
+

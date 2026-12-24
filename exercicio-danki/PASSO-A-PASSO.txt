@@ -1,0 +1,17 @@
+PASSO A PASSO - EXERCÍCIO 1 DANKI LAB
+
+1. Extraia o exercicio-danki.zip (botão direito > Extrair tudo).
+2. Abra a pasta extraída, clique com o botão direito e escolha "Abrir no Terminal".
+3. Rode:  python exercicio_danki.py
+   (no Windows, se não funcionar:  py exercicio_danki.py)
+4. Para cada e-mail, digite um número de 1 a 5 e aperte Enter.
+5. Confira o tempo: o README registra 01:41,85 para os 15 e-mails.
+   Se o seu resultado for diferente, atualize a tabela "Antes x Depois".
+6. Abra https://github.com/EduardoRaymondBeniste/README
+7. Clique em Add file > Upload files, arraste os arquivos extraídos
+   (não o ZIP) e clique em Commit changes.
+8. Abra o arquivo readmy.py, clique na lixeira e em Commit changes.
+9. Recarregue a página e confira a tabela "Antes x Depois".
+10. Entregue ao curso o link do repositório e o PDF documentacao-danki-lab.pdf.
+
+SEGURANÇA: nunca envie senhas ao GitHub nem em capturas de tela.
