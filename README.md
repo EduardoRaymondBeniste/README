@@ -8,8 +8,6 @@ A tarefa
 Escolher uma tarefa repetitiva e automatizar. A escolhida foi limpar e organizar a caixa de entrada: separar propagandas e newsletters do que precisa ser guardado, como vagas, cursos, contas e avisos de segurança.
 
 Autor: Eduardo Raymond Beniste
-E-mail: eduardoraymondbeniste999@gmail.com
-WhatsApp: (21) 99733-2750
 
 O que faz
 
